@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis Engenharia & Materiais Avançados</title>
+    <style>
+        /* CSS Integrado para facilitar o uso em arquivo único */
+        :root {
+            --primary: #0a192f;
+            --secondary: #112240;
+            --accent: #233554;
+            --highlight: #00b4d8;
+            --text-light: #e6f1ff;
+            --text-dark: #8892b0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--primary);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header e Navegação */
+        header {
+            background: rgba(10, 25, 47, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--highlight);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2.5rem;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--highlight);
+        }
+
+        /* Seção Hero (Apresentação) */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 0 10%;
+            margin-top: 40px;
+        }
+
+        .tagline {
+            color: var(--highlight);
+            font-family: monospace;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            max-width: 900px;
+            line-height: 1.1;
+            color: var(--text-light);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            color: var(--text-dark);
+        }
+
+        .btn {
+            padding: 15px 35px;
+            background: transparent;
+            color: var(--highlight);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--highlight);
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: rgba(0, 180, 216, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* Divisões/Serviços */
+        .services {
+            padding: 8rem 10%;
+            background: var(--secondary);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 4rem;
+            color: var(--text-light);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background: var(--primary);
+            padding: 2.5rem;
+            border-radius: 6px;
+            border-top: 4px solid var(--accent);
+            transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-top-color: var(--highlight);
+        }
+
+        .card h3 {
+            color: var(--text-light);
+            margin-bottom: 1.2rem;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--text-dark);
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 1px solid var(--accent);
+        }
+
+        /* Responsividade para celulares */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero {
+                padding: 0 5%;
+            }
+            .services {
+                padding: 5rem 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00b4d8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            Aegis<span>Engenharia</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre a Corporação</a></li>
+                <li><a href="#atuacao">Áreas de Atuação</a></li>
+                <li><a href="#pesquisa">P&D Integrado</a></li>
+                <li><a href="#contato">Presença Global</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <p class="tagline">TECNOLOGIA APLICADA</p>
+        <h1>Construindo o amanhã com infraestrutura avançada.</h1>
+        <p>Desenvolvemos soluções integradas em engenharia civil e ciência dos materiais de alto desempenho. Do cálculo estrutural à química dos compósitos, resolvemos os desafios mais complexos do setor.</p>
+        <a href="#atuacao" class="btn">Conheça Nossas Divisões</a>
+    </section>
+
+    <section id="atuacao" class="services">
+        <h2 class="section-title">Nossa Expertise</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Infraestrutura Civil</h3>
+                <p>Gestão e execução de megaestruturas, pontes, rodovias e fundações profundas. Aplicamos modelagem avançada para garantir estabilidade, segurança e durabilidade no ciclo de vida da obra.</p>
+            </div>
+            <div class="card">
+                <h3>Ciência dos Materiais</h3>
+                <p>Pesquisa, caracterização e aplicação de novos compósitos, ligas de alta resistência e concretos de ultra-alto desempenho. Focamos em resistência mecânica, propriedades térmicas e durabilidade.</p>
+            </div>
+            <div class="card">
+                <h3>Engenharia Sustentável</h3>
+                <p>Incorporação de práticas modernas de otimização de recursos. Reduzimos a pegada de carbono através da eficiência energética estrutural e do aproveitamento inteligente de materiais inovadores.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aegis Engenharia & Materiais Avançados. Todos os direitos reservados.</p>
+        <p style="font-size: 0.85rem; margin-top: 15px;">Certificação ISO 9001 | Conformidade OHSAS 18001</p>
+    </footer>
+
+    <script>
+        /* Script simples para criar uma rolagem suave ao clicar nos links do menu */
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
